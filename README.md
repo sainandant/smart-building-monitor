@@ -192,4 +192,4 @@ Built as a portfolio demonstration for IoT and facility management expertise.
 - IoT/sensor simulation
 - Data visualization skills
 - Clean code architecture
-- Facility management domain knowledge
+- Facility management domain knowledge.
